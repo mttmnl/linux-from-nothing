@@ -1,0 +1,9 @@
+*
+!.gitignore
+!Dockerfile
+!run.sh
+!src
+!src/grub.cfg
+!src/main.sh
+!src/initramfs
+!src/initramfs/main.c
